@@ -1,20 +1,20 @@
 breakdown,value,followers
 country,DE,4
 country,BD,1
-country,HK,1
 country,FI,1
+country,HK,1
 country,TW,4
 country,IN,3
 country,KR,3
-country,NZ,1
 country,FR,1
+country,NZ,1
 country,SE,1
 country,SG,1
 country,TH,2
-country,AU,10
+country,AU,9
 country,LA,1
 country,PH,1
-country,VN,639
+country,VN,640
 country,ID,2
 country,GB,2
 country,PL,1
@@ -22,54 +22,54 @@ country,KH,1
 country,NL,2
 country,CA,4
 country,US,6
-city,"Ha Long, Quảng Ninh Province",2
+city,"London, England",1
+city,"Sydney, New South Wales",2
 city,"Hà Đông, Hanoi",2
-city,"Sydney, New South Wales",3
+city,"Ha Long, Quảng Ninh Province",2
+city,"Fernvale, Queensland",1
 city,"Hue, Thừa Thiên–Huế Province",2
+city,"Dat Do, Đồng Nai Province",1
+city,"Perth, Western Australia",1
 city,"Da Nang, Da Nang",9
-city,"Huong Canh, Vĩnh Phúc Province",1
-city,"Hong Kong, Hong Kong",1
 city,"Rotterdam, Zuid-Holland",2
+city,"Hai Duong, Hải Dương Province",1
+city,"Tây Ninh, Tây Ninh Province",1
+city,"Navi Mumbai (New Mumbai), Maharashtra",1
+city,"Winnipeg, Manitoba",1
 city,"Phuong Mao, Bắc Ninh Province",2
-city,"Pleiku, Gia Lai Province",1
 city,"Phúc Lý, Hanoi",4
-city,"Ai Mo, Hanoi",2
 city,"Taoyüan, Taoyuan City",2
+city,"Lãng Ngâm, Bắc Ninh Province",1
 city,"Di An, Bình Dương Province",18
-city,"Ho Chi Minh City, Ho Chi Minh City",455
-city,"Tràm Chim, Đồng Tháp Province",1
-city,"Long Xuyên, An Giang Province",2
+city,"Ho Chi Minh City, Ho Chi Minh City",458
+city,"Xinbei, New Taipei City",1
 city,"Long Thành, Đồng Nai Province",4
 city,"Phùng Khoang, Hanoi",5
 city,"Melbourne, Victoria",5
-city,"Bao Loc, Lâm Đồng Province",1
-city,"Bac Quang, Hà Giang Province",1
+city,"Warsaw, Masovian Voivodeship",1
+city,"Thanh Am, Hanoi",1
+city,"Dong Ra, Haiphong",1
 city,"Can Tho, Cần Thơ",2
 city,"Buon Me Thuot, Đắk Lắk Province",3
 city,"Ben Cat, Bình Dương Province",4
-city,"Gia Lâm, Hanoi",2
-city,"Tuyên Quang, Tuyên Quang Province",1
+city,"Gia Lâm, Hanoi",3
 city,"Biên Hòa, Đồng Nai Province",13
 city,"Binh Minh, Vĩnh Long Province",2
 city,"Frankfurt, Hessen",2
-city,"Yen Nguu, Hanoi",3
-city,"Hai Phong, Haiphong",5
+city,"Loc Hai, Thanh Hóa Province",1
+city,"Yen Nguu, Hanoi",4
+city,"Hai Phong, Haiphong",4
 city,"Thu Dau Mot, Bình Dương Province",6
-city,"Ulricehamn, Västra Götaland County",1
 city,"Tân An, Long An Province",3
 city,"Phan Thiet, Bình Thuận Province",2
 city,"Nha Trang, Khánh Hòa Province",3
-city,"Vung Tau, Bà Rịa–Vũng Tàu Province",5
-city,"Ba To, Quảng Ngãi Province",1
-city,"Lai Khê, Hải Dương Province",1
-city,"Huong Thuy, Thừa Thiên–Huế Province",1
+city,"Vung Tau, Bà Rịa–Vũng Tàu Province",4
 city,"Đà Lạt, Lâm Đồng Province",4
 city,"Hanoi, Hanoi",20
-city,"Huyen Chau Thanh, Kiên Giang Province",1
 city,"Trang Bom, Đồng Nai Province",2
 age,13-17,6
-age,18-24,271
-age,25-34,314
+age,18-24,272
+age,25-34,313
 age,35-44,79
 age,45-54,18
 age,55-64,2
